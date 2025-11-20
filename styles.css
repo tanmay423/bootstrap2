@@ -1,0 +1,186 @@
+.carousel-bg {
+    height: 100vh; /* Full-screen height */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+  }
+
+  .carousel-caption {
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: #fff;
+  }
+
+  .carousel-caption h5 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+  }
+
+  .carousel-caption p {
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .btn {
+    padding: 0.8rem 2rem;
+    font-size: 1rem;
+  }
+          .search-bar-section {
+            background-color: #10132f; /* Dark background color */
+          }
+        
+          .form-control,
+          .form-select {
+            background-color: #1c1e3d;
+            color: #fff;
+            border: 1px solid #323759;
+          }
+        
+          .form-control::placeholder {
+            color: #7c819b;
+          }
+        
+          .btn-danger {
+            background-color: #ff5c5c;
+            border-color: #ff5c5c;
+          }
+        
+          .btn-danger:hover {
+            background-color: #ff4444;
+          }
+          .card img {
+    height: 200px;
+    object-fit: cover;
+  }
+  .badge {
+    position: absolute;
+    bottom: 15px;
+    left: 15px;
+    font-size: 14px;
+    padding: 5px 10px;
+  }
+  .newsletter-section {
+    background: url(img/newsletter.png) no-repeat center center/cover;
+    height: 30vh;
+    margin-bottom: 50px;
+    margin-top: 50px;
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+  }
+  .newsletter-section .form-control {
+    border-radius: 0.5rem 0 0 0.5rem;
+  }
+  .newsletter-section .btn {
+    border-radius: 0 0.5rem 0.5rem 0;
+  }
+  .bg-info{
+    height: 5px;
+  }
+  .yth{
+    background-image: url(img/video.png);
+    height: 90vh;
+    object-fit: cover;
+    position: relative;
+
+
+  }
+  .tre{
+    position: absolute;
+    top: 60%;
+    left: 45%;
+  }
+
+  .hhh{
+   
+        font-family: "Nothing You Could Do", serif;
+        font-weight: 400;
+        font-style: normal;
+        font-size: 150px;
+        position: absolute;
+        top: 25%;
+        left: 23%;
+      
+      
+  }
+  .lol img{
+    height: 100px;
+    width: 100px;
+
+  }
+  .trip-card img {
+    border-radius: 10px;
+    object-fit: cover;
+  }
+  .trip-date {
+    color: #6c757d;
+    font-size: 14px;
+  }
+  .trip-title {
+    color: black;
+    font-size: 16px;
+    transition: color 0.3s ease;
+  }
+  .trip-title:hover {
+    color: red;
+  }
+  {
+    background-color: #0d1b2a;
+    color: #ffffff;
+  }
+  .footer {
+    background-color: #0d1b2a;
+    padding: 40px 0;
+  }
+  .footer h5 {
+    color: #ffffff;
+    font-weight: bold;
+    margin-bottom: 20px;
+  }
+  .footer a {
+    color: #c3cbd8;
+    text-decoration: none;
+  }
+  .footer a:hover {
+    color: #f05454;
+  }
+  .footer .social-icons a {
+    color: #c3cbd8;
+    margin-right: 15px;
+    font-size: 20px;
+  }
+  .footer .social-icons a:hover {
+    color: #f05454;
+  }
+  .footer .instagram img {
+    border-radius: 10px;
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    margin-right: 10px;
+    margin-bottom: 10px;
+  }
+  .footer .copyright {
+    color: #c3cbd8;
+    font-size: 14px;
+    margin-top: 20px;
+    text-align: center;
+  }
+
+  .san{
+    height: 90vh;
+    object-fit: cover;
+    position: relative;
+    top: 25%;
+    left: 3%;
+
+
+  }
+  
+
+  <button type="button" class="btn btn-primary btn-sm">Small button</button>
+
+  position-absolute top-0 start-0

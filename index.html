@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nothing+You+Could+Do&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.cssbtn-sm">
+<link rel="stylesheet" href="styles.css">
+</head>
+
+
+<body>
+    <!---nav bar-->
+    <section>
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <div class="container-fluid">
+              <a class="navbar-brand" href="#"> <img src="img/logo.png" alt=""></a>
+              <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarScroll" aria-controls="navbarScroll" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+              </button>
+              <div class="collapse navbar-collapse" id="navbarScroll">
+                <ul class="navbar-nav me-auto my-2 my-lg-0 navbar-nav-scroll" style="--bs-scroll-height: 100px;">
+                  <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="#">Home</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="#">About</a>
+                  </li> <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="#">Destination</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" href="#"></a>
+                  </li>
+                  <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                      pages
+                    </a>
+                    <ul class="dropdown-menu">
+                      <li><a class="dropdown-item" href="#">Action</a></li>
+                      <li><a class="dropdown-item" href="#">Another action</a></li>
+                      <li><hr class="dropdown-divider"></li>
+                      <li><a class="dropdown-item" href="#">Something else here</a></li>
+                    </ul>
+                  </li>
+                  <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                      blog
+                    </a>
+                    <ul class="dropdown-menu">
+                      <li><a class="dropdown-item" href="#">Action</a></li>
+                      <li><a class="dropdown-item" href="#">Another action</a></li>
+                      <li><hr class="dropdown-divider"></li>
+                      <li><a class="dropdown-item" href="#">Something else here</a></li>
+                    </ul>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" aria-disabled="true">contact</a>
+                  </li>
+                </ul>
+                <form class="d-flex" role="search">
+                  <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+                  <button class="btn btn-outline-success" type="submit"><img src="https://img.icons8.com/?size=50&id=7695&format=png" alt=""></button>
+                </form>
+              </div>
+            </div>
+          </nav>
+    </section>
+    <section>
+        <div id="carouselExampleCaptions" class="carousel slide carousel-fade">
+          <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+          </div>
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <div class="carousel-bg" style="background-image: url('img/banner.png');">
+                <div class="carousel-caption d-flex flex-column align-items-center justify-content-center">
+                  <h2 class="san text-white align-items-center hhh"><i>Indonesia</i></h2>
+                  <p>Pixel perfect design with awesome content</p>
+                  <button type="button" class="btn btn-primary">Explore Now</button>
+                </div>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <div class="carousel-bg" style="background-image: url('img/banner2.png');">
+                <div class="carousel-caption d-flex flex-column align-items-center justify-content-center">
+                  <h2 class="san text-white align-items-center hhh"><i>australia</i></h2>
+                  <p>Pixel perfect design with awesome content</p>
+                  <button type="button" class="btn btn-primary">Explore Now</button>
+                </div>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <div class="carousel-bg" style="background-image: url('img/banner3.png');">
+                <div class="carousel-caption d-flex flex-column align-items-center justify-content-center">
+                  <h<h2 class="san text-white align-items-center hhh"><i>Switzerland</i></h2>
+                  <p>Pixel perfect design with awesome content</p>
+                  <button type="button" class="btn btn-primary">Explore Now</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+      </section>
+<!---another nav bar-->
+        <section class="search-bar-section py-4">
+            <div class="container">
+              <div class="row justify-content-center align-items-center">
+                <div class="col-auto">
+                  <h5 class="text-white mb-0">Where you want to go?</h5>
+                </div>
+                <div class="col-md-2">
+                  <input type="text" class="form-control" placeholder="Where to go?" />
+                </div>
+                <div class="col-md-2">
+                  <select class="form-select">
+                    <option selected>Date</option>
+                    <option value="1">Today</option>
+                    <option value="2">Tomorrow</option>
+                    <option value="3">Custom</option>
+                  </select>
+                </div>
+                <div class="col-md-2">
+                  <select class="form-select">
+                    <option selected>Travel type</option>
+                    <option value="1">Business</option>
+                    <option value="2">Vacation</option>
+                    <option value="3">Adventure</option>
+                  </select>
+                </div>
+                <div class="col-auto">
+                  <button class="btn btn-danger">Search</button>
+                </div>
+              </div>
+            </div>
+        </section>
+<section>
+  <div class="container mt-5">
+    <div class="row g-4">
+      <!-- Card 1 -->
+      <div class="col-md-4">
+        <div class="card position-relative">
+          <img src="img/1.png" class="card-img-top" alt="Italy">
+          <div class="card-body">
+            <h5 class="card-title">Italy</h5>
+           <button type="button" class="btn btn-info position-absolute top-0 start-0 ">7 places</button>
+          </div>
+        </div>
+      </div>
+      <!-- Card 2 -->
+      <div class="col-md-4">
+        <div class="card position-relative">
+          <img src="img/2.png" class="card-img-top" alt="Brazil">
+          <div class="card-body">
+            <h5 class="card-title">Brazil</h5>
+             <button type="button" class="btn btn-info position-absolute top-0 start-0 ">6 places</button>
+          </div>
+        </div>
+      </div>
+      <!-- Card 3 -->
+      <div class="col-md-4">
+        <div class="card position-relative">
+          <img src="img/3.png" class="card-img-top" alt="America">
+          <div class="card-body">
+            <h5 class="card-title">America</h5>
+            <button type="button" class="btn btn-info position-absolute top-0 start-0 ">4 places</button> 
+          </div>
+        </div>
+      </div>
+      <!-- Card 4 -->
+      <div class="col-md-4">
+        <div class="card position-relative">
+          <img src="img/4.png" class="card-img-top" alt="Nepal">
+          <div class="card-body">
+            <h5 class="card-title">Nepal</h5>
+             <button type="button" class="btn btn-info position-absolute top-0 start-0 ">3 places</button>
+            
+          </div>
+        </div>
+      </div>
+      <!-- Card 5 -->
+      <div class="col-md-4">
+        <div class="card position-relative">
+          <img src="img/5.png" class="card-img-top" alt="Maldives">
+          <div class="card-body">
+            <h5 class="card-title">Maldives</h5>
+           <button type="button" class="btn btn-info position-absolute top-0 start-0 ">4 places</button>
+          </div>
+        </div>
+      </div>
+      <!-- Card 6 -->
+      <div class="col-md-4">
+        <div class="card position-relative">
+          <img src="img/6.png" class="card-img-top" alt="Indonesia">
+          <div class="card-body">
+            <h5 class="card-title">Indonesia</h5>
+            <button type="button" class="btn btn-info position-absolute top-0 start-0 ">5 places</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  </section>
+  <!--another nav bar-->
+  <section class="newsletter-section d-flex justify-content-center align-items-center">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-8 mx-auto text-center">
+          <h2 class="mb-3">Subscribe Our Newsletter</h2>
+          <p class="mb-4">Subscribe to our newsletter to get offers and updates about new places to discover.</p>
+          <form class="d-flex justify-content-center">
+            <input type="email" class="form-control me-2" placeholder="Your mail" required>
+            <button type="submit" class="btn btn-danger">Subscribe</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!------*************************************** popular places-->
+ <section class="container">
+  <div class="row g-4">
+  <div class="card mx-4" style="width: 18rem;">
+    <img src="img/1 (2).png" class="card-img-top" alt="...">
+    <div class="card-body">
+      <h5 class="card-title">california</h5>
+      <button type="button" class="btn btn-primary btn-sm position-absolute top-0 start-0">$500</button>
+      <p class="card-text">United State Of America</p>
+      <label>
+    <input type="radio" name="rating" value="4"> ★★★★☆
+  </label><br>
+
+    </div>
+  </div>
+  <div class="card mx-4" style="width: 18rem;">
+    <img src="img/2 (2).png" class="card-img-top" alt="...">
+    <div class="card-body">
+      <h5 class="card-title">koroal megna</h5>
+      <button type="button" class="btn btn-primary btn-sm position-absolute top-0 start-0">$500</button>
+      <p class="card-text">United State Of America</p>
+      <label>
+    <input type="radio" name="rating" value="4"> ★★★★☆
+  </label><br>
+
+    </div>
+  </div>
+  <div class="card mx-4" style="width: 18rem;">
+    <img src="img/3 (2).png" class="card-img-top" alt="...">
+    <div class="card-body">
+      <h5 class="card-title">london</h5>
+      <button type="button" class="btn btn-primary btn-sm position-absolute top-0 start-0">$500</button>
+      <p class="card-text">United State Of America</p>
+      <label>
+    <input type="radio" name="rating" value="4"> ★★★★☆
+  </label><br>
+
+    </div>
+  </div>
+  <div class="card mx-4" style="width: 18rem;">
+    <img src="img/4 (1).png" class="card-img-top" alt="...">
+    <div class="card-body">
+      <h5 class="card-title">miami beach</h5>
+      <button type="button" class="btn btn-primary btn- position-absolute top-0 start-0">$500</button>
+      <p class="card-text">United State Of America</p>
+      <label>
+    <input type="radio" name="rating" value="4"> ★★★★☆
+  </label><br>
+
+    </div>
+  </div>
+  <div class="card mx-4" style="width: 18rem;">
+    <img src="img/5 (1).png" class="card-img-top" alt="...">
+    <div class="card-body">
+      <h5 class="card-title">california</h5>
+      <button type="button" class="btn btn-primary btn-sm position-absolute top-0 start-0">$500</button>
+      <p class="card-text">United State Of America</p>
+      <label>
+    <input type="radio" name="rating" value="4"> ★★★★☆
+  </label><br>
+
+    </div>
+  </div>
+  <div class="card mx-4" style="width: 18rem;">
+    <img src="img/6 (1).png" class="card-img-top" alt="...">
+    <div class="card-body">
+      <h5 class="card-title">saintmartin iceland</h5>
+      <button type="button" class="btn btn-primary btn-sm position-absolute top-0 start-0">$500</button>
+      <p class="card-text">United State Of America</p>
+      <label>
+    <input type="radio" name="rating" value="4"> ★★★★☆
+  </label><br>
+
+    </div>
+  </div>
+
+ </section>
+<!---*********************** more places-->
+<section class=" mx-4 my-5">
+</div>
+<div class="text-center align-items-center">
+  <button type="button" class="btn btn-danger">more places</button>
+</div>
+</section>
+<!---########################### video-->
+<div class="yth">
+  <h2 class="text-white align-items-center hhh"><i>enjoy video</i></h2>
+
+  <a class="tre btn btn-primary rounded-pill" href="https://youtu.be/ev40ebyZEOU?si=JnQsJVlVCSY2zZUe" role="button">Watch Video</a>
+
+</div>
+<!---------@@@@@@@@@@@@@@@@@@@@@@@@@@@@ logo-->
+<section>
+<div class="container text-center my-5">
+  <div class="row">
+    <!-- Card 1 -->
+    <div class="col-md-4">
+      <div class="lol">
+        <img src="img/train.png" alt="">
+        <h5 class="fw-bold">Comfortable Journey</h5>
+        <p class="card-text">A wonderful serenity has taken to the possession of my entire soul.</p>
+      </div>
+    </div>
+    <!-- Card 2 -->
+    <div class="col-md-4">
+      <div class="lol">
+       <img src="img/hotel.png" alt="">
+        <h5 class="fw-bold">Luxuries Hotel</h5>
+        <p class="card-text">A wonderful serenity has taken to the possession of my entire soul.</p>
+      </div>
+    </div>
+    <!-- Card 3 -->
+    <div class="col-md-4">
+      <div class="lol">
+       <img src="img/world.png" alt="">
+        <h5 class="fw-bold">Travel Guide</h5>
+        <p class="card-text">A wonderful serenity has taken to the possession of my entire soul.</p>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+<!---%%%%%%%%%%%%%%%%%%%%%%%%% slide show-->
+<div id="carouselExampleIndicators" class="carousel slide">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner"> 
+    <div class="carousel-item active">
+      <img src="img/Screenshot 2025-02-01 171714.png" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="img/Screenshot 2025-02-01 171714.png" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="img/Screenshot 2025-02-01 171714.png" class="d-block w-100" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+<section>
+<div class="container my-5">
+  <h2 class="text-center mb-5">Recent Trips</h2>
+  <div class="row">
+    <!-- Trip Card 1 -->
+    <div class="col-md-4">
+      <div class="trip-card">
+        <img
+          src="img/1 (1).png"
+          alt="Trip Image 1"
+          class="img-fluid"
+        >
+        <p class="trip-date mt-3">Oct 12, 2019</p>
+        <p class="trip-title">Journeys Are Best Measured In New Friends</p>
+      </div>
+    </div>
+    <!-- Trip Card 2 -->
+    <div class="col-md-4">
+      <div class="trip-card">
+        <img
+          src="img/2 (1).png"
+          alt="Trip Image 2"
+          class="img-fluid"
+        >
+        <p class="trip-date mt-3">Oct 12, 2019</p>
+        <p class="trip-title">Journeys Are Best Measured In New Friends</p>
+      </div>
+    </div>
+    <!-- Trip Card 3 -->
+    <div class="col-md-4">
+      <div class="trip-card">
+        <img
+          src="img/3 (1).png"
+          alt="Trip Image 3"
+          class="img-fluid"
+        >
+        <p class="trip-date mt-3">Oct 12, 2019</p>
+        <p class="trip-title">Journeys Are Best Measured In New Friends</p>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!---77777777777777777777777 footer-->
+<body class="kon">
+  <footer class="footer">
+    <div class="container">
+      <div class="row">
+        <!-- Logo and Address -->
+        <div class="col-lg-3 col-md-6">
+          <h5>Travelo</h5>
+          <p>5th flora, 700/D kings road, green lane New York-1782</p>
+          <p>+10 367 826 2567</p>
+          <p>contact@carpenter.com</p>
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-pinterest"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <!-- Company Links -->
+        <div class="col-lg-3 col-md-6">
+          <h5>Company</h5>
+          <ul class="list-unstyled">
+            <li><a href="#">Pricing</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Gallery</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+        <!-- Popular Destination -->
+        <div class="col-lg-3 col-md-6">
+          <h5>Popular Destination</h5>
+          <ul class="list-unstyled">
+            <li><a href="#">Indonesia</a></li>
+            <li><a href="#">India</a></li>
+            <li><a href="#">Italy</a></li>
+            <li><a href="#">France</a></li>
+            <li><a href="#">America</a></li>
+            <li><a href="#">Switzerland</a></li>
+            <li><a href="#">Canada</a></li>
+            <li><a href="#">England</a></li>
+          </ul>
+        </div>
+        <!-- Instagram -->
+        <div class="col-lg-3 col-md-6">
+          <h5>Instagram</h5>
+          <div class="d-flex flex-wrap instagram">
+            <img src="img/1 (3).png" alt="Instagram Image 1">
+            <img src="img/2 (3).png" alt="Instagram Image 2">
+            <img src="img/3 (3).png" alt="Instagram Image 3">
+            <img src="img/4 (2).png" alt="Instagram Image 4">
+            <img src="img/5 (2).png" alt="Instagram Image 5">
+            <img src="img/6 (2).png" alt="Instagram Image 6">
+          </div>
+        </div>
+      </div>
+      <div class="copyright">
+        Copyright ©2025 All rights reserved | This template is made with ❤️ by <a href="#">Colorlib</a>
+      </div>
+    </div>
+  </footer>
+
+
+
+      
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
